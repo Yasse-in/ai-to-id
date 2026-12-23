@@ -1,0 +1,68 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets, credentials and local machine configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+config.local.*
+*.secret
+
+# IDE / OS junk
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build intermediates (the working dist\ distribution is tracked intentionally)
+build/
+*.spec.bak
+*.manifest.bak
+
+# Runtime workspaces, logs and personal working documents
+workspace/
+logs/
+*.log
+sample_work/
+personal/
+inspect/
+samples/
+*.ai
+*.ait
+*.indd
+*.idml
+!tests/fixtures/sample_mixed.ai
+
+# Temporary conversion outputs / archives
+*.tmp
+*.temp
+*.bak
+~$*
+release/
+*.zip
+
+# Local release / test folders
+dist-test/
+zip_test/
