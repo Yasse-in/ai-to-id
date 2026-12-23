@@ -66,3 +66,4 @@ release/
 # Local release / test folders
 dist-test/
 zip_test/
+dist/
